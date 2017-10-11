@@ -1,5 +1,6 @@
 ### **LAB ASSIGNMENT #3**
 <h2>
+<p>Beijing PM2.5 Data is picked for task1, and it predicts the value of PM2.5 at the selected time of one day.</p>
 <p>Here's the screenshoot of task1.</p>
 <p><img src="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/blob/master/Lab3/documentation/task1-1.png" /></p>
 <p><img src="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/blob/master/Lab3/documentation/task1-2.png" /></p>
@@ -17,6 +18,7 @@
 <p><img src="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/blob/master/Lab3/documentation/task2-9.png" /></p>
 </h2>
 <h2>
+<p>changing the kernel doesn't affect the accuracy of the model</p>
 <p>Here's the screenshoot of task3.</p>
 <p><img src="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/blob/master/Lab3/documentation/task3.png" /></p>
 </h2>
