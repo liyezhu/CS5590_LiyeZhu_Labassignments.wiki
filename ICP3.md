@@ -1,4 +1,4 @@
-### **ICP #2**
+### **ICP3**
 <h2>
 <p>1. Show the graph in Tensorboard</p>
 <p>I used "tensorboard --logdir='improved_graph'" command in the terminal to accomplish this task.</p>
