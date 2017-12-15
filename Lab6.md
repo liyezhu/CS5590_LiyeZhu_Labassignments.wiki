@@ -26,6 +26,6 @@
 
 <h2>
 <p><a href="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/tree/master/Lab6/source">Link to the source code</a></p>
-<p><a href="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/tree/master/Lab6/documentaion/report.docx">Link to the report</a></p>
+<p><a href="https://github.com/liyezhu/CS5590_LiyeZhu_Labassignments/tree/master/Lab6/documentation/report.docx">Link to the report</a></p>
 </h2>
 
